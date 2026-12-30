@@ -454,16 +454,9 @@ header {
 }
 
 .contact-links a {
-    background: var(--surface);
-
-    color: var(--text);
-
-    border: 1px solid var(--border);
-
-    padding: 12px 22px;
-    border-radius: 8px;
-
-    transition: 0.3s;
+    display: inline-block;
+    text-decoration: none;
+    cursor: pointer;
 }
 
 .contact-links a:hover {
